@@ -764,6 +764,7 @@ Causal Language Models (CLM)
 Benchmark Datasets
 -----------------------------------
 
+* `Salegine Arabic Routing Benchmark <https://github.com/digitalalta/salegine-arabic-routing>`_ {MIT} - 48 fictional Arabic and English support cases with eight input variants each for testing how reference codes affect language identification. Includes an offline Node.js scorer and a Swift adapter.
 
 Evaluation Metrics
 --------------------------------
